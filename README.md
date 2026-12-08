@@ -22,7 +22,7 @@ options, including Venmo, Cash App, and Rejoicy.
 
 ## User Interface
 
-![Payment Interface](Payment.png)
+![Payment Interface](Images/Payment.png)
 
 *UI reconstruction based on my original implementation.*
 
